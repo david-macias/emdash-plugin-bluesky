@@ -16,7 +16,9 @@
     "bluesky",
     "atproto",
     "social",
-    "feed"
+    "feed",
+    "astro",
+    "cms"
   ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
