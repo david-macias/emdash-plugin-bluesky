@@ -2,7 +2,7 @@
 
 Show a Bluesky feed or a single Bluesky post on an [EmDash](https://emdashcms.com) site. Native EmDash plugin, no API key needed: it reads the Bluesky public API (no auth) and caches the result, so a Bluesky outage can never break a page.
 
-> Status: v1.0.9. Built for EmDash 1.5.x and 1.6.x.
+> Status: v1.0.10. Built for EmDash 1.5.x, 1.6.x and 1.7.x.
 
 ## Install
 
@@ -122,6 +122,7 @@ The unit tests run against a small `definePlugin` stub (the real `emdash` entry 
 
 ## Changelog
 
+- **1.0.10** — EmDash 1.7 support: the peer range is now `1.5.x || 1.6.x || 1.7.x`, and the development dependency is EmDash 1.7.0. No code changes; the plugin uses the same APIs on all three versions.
 - **1.0.9** — README: the status line at the top now says v1.0.9 and EmDash 1.5.x and 1.6.x (it had been stuck at v1.0.3 since 1.0.3). No code changes.
 - **1.0.8** — EmDash 1.6 support: the peer range is now `1.5.x || 1.6.x`, and the development dependency is EmDash 1.6.0. No code changes; the plugin uses the same APIs on both versions.
 - **1.0.7** — Performance: settings are read once per request instead of up to six times (the feed route loaded them twice per call, and the page calls the route twice), and the ten settings keys are fetched in parallel instead of one at a time.
